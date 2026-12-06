@@ -10,6 +10,10 @@
 
 <h1 align="center">Zynode</h1>
 
+<p align="center">
+  <b>English</b> · <a href="https://github.com/zynodeHQ/.github/blob/master/profile/README.si.md">සිංහල</a>
+</p>
+
 <p align="center"><b>Building Digital Experiences.</b></p>
 
 <p align="center">
